@@ -1,0 +1,1 @@
+![EER diagram of database](https://i.imgur.com/Mw2HHAM.png)
