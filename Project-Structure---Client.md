@@ -1,5 +1,5 @@
 # Client
-##File system:
+## File system:
 * node_modules/
   * dependencies installed by npm install. Do not add to git
 * public/
@@ -18,7 +18,7 @@
   * widgets.js
     * Collection of small components, currently only Alert
 
-##Dependencies: 
+## Dependencies: 
 * React with react-simplified and Webpack (not react-create-app)
   * Making Components for distinct objects in HTML with their own state
   * react-simplified lets you be lazy about setState
