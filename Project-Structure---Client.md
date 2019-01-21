@@ -1,5 +1,24 @@
 # Client
-Dependencies: 
+##File system:
+* node_modules/
+  * dependencies installed by npm install. Do not add to git
+* public/
+  * public files served to the client, most notably index.html and bundle.js, but also image files both original and uploaded
+* src/
+  * Components/
+    * React components, each subfolder consisting of one component, or one small group of components, with a single css file local to them
+  * map/
+    * The map component
+  * Services/
+    * Service classes that talk to the server API
+  * Autocomplete.js
+    * autocomplete function for text fields
+  * index.js
+    * Sets up the BrowserRouter and the routes. Entry point
+  * widgets.js
+    * Collection of small components, currently only Alert
+
+##Dependencies: 
 * React with react-simplified and Webpack (not react-create-app)
   * Making Components for distinct objects in HTML with their own state
   * react-simplified lets you be lazy about setState
@@ -23,27 +42,3 @@ Dependencies:
 * Jest, babel-jest, Enzyme
   * Testing frameworks
 
-# Server
-Dependencies: 
-* Babel
-* Express, body-parser, express-file-upload
-  * Basic server that lets you define REST requests and middleware functions. 
-  * Body-parser is middleware that parses bodies in HTTP requests.
-  * express-file-upload to upload images to server
-* mysql2
-  * mysql API for js
-* lodash
-  * used for deep object merging in config.js
-* path
-  * system-independent path joining and navigation
-* nodemailer
-  * sending emails from js
-* jsonwebtoken
-*  web tokens for authentication
-* argon2
-  * safe password hashing
-* fs for file loading for loading certificate and sql files for testing
-* nodemon
-  * monitors and reruns server on file change during development
-* node-fetch for server tests
-* jest for tests
