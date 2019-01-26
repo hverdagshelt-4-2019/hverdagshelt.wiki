@@ -12,5 +12,10 @@
 ## Companies can
 * [Change status of tickets they've been added to](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-11)
 ## Commune workers can
-* [Change status of tickets in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-11)
-* [Create a user on the system](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-12)
+* [Change status of tickets in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-12)
+* [Create a user on the system](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-13)
+* [See a list of all open and closed tickets](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-14)
+* [Register events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-15)
+* [Edit and delete events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-16)
+* [Add a company to a ticket](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-17)
+
