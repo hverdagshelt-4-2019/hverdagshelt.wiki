@@ -7,3 +7,4 @@ Contribute their information, thoughts and complaints to the issue
 High
 ## Criteria
 * Logged in users can create comments on a ticket
+* Comments are displayed on the ticket
