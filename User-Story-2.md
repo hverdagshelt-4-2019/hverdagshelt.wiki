@@ -5,7 +5,7 @@ Log into the system
 Use the system
 ### Priority
 High
-## Criterias 
+## Criteria
 * Valid combination of email and password entered
 * If not valid combination, error shows
 * User is given valid token and will be redirected to home page
