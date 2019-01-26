@@ -1,7 +1,7 @@
 Visual paradigm decided to eat it and stop working :/
 ![](https://i.imgur.com/cFWCxFH.png)
 
-It mainly consisted of:
+It consisted of:
 dao superclass that all Dao files inherit from
 different dao files that are all used by server.js
 
