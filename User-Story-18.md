@@ -1,6 +1,6 @@
 Company users
 ## wants to
-Assign the ticket to another commune they have a deal with
+Assign the ticket to another company they have a deal with
 ## so they can
 Distribute and choose how they complete ticket freely 
 ### Priority
