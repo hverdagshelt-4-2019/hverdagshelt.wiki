@@ -5,6 +5,6 @@ Report faults and shortcomings
 Give feedback to their commune
 ### Priority
 High
-## Criterias
+## Criteria
 * Valid form data entered with map location chosen, option of adding picture
 * New ticket is registered in list of users tickets and in list of tickets in the correct commune
