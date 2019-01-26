@@ -5,4 +5,4 @@
 * [Database model](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/Database-model)
 * [Installation](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/Installation)
 * [CI and testing](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/CI-and-testing)
-* [Safety](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/Safety)
+* [Security](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/Security)
