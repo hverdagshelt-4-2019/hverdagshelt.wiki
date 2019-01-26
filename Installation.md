@@ -1,9 +1,9 @@
 Compile bundle.js:
-`cd hverdagshelt/client;`
-
-`npm install;`
-
-`npm run build-prod;`
+```
+cd hverdagshelt/client;
+npm install;
+npm run build-prod;
+```
 
 Set up server:
 
@@ -22,17 +22,15 @@ Get a valid CA certificate
 
 Run the following to set up the server's dependencies: 
 
-```cd server
-
-`sudo npm install -g node-gyp; `
 ```
-`npm install;`
-
-`cd sslcert;`
-
-`./ssl_setup.sh;`
-
+cd server
+sudo npm install -g node-gyp; 
+npm install;
+cd sslcert;
+./ssl_setup.sh;
+```
 To start the server, run the following:
-`cd server;`
-
-`npm run start-prod`
+```
+cd server;
+npm run start-prod
+``` 
