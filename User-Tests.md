@@ -49,7 +49,7 @@ We’ll test one user at a time, to ensure that one user will not influence anot
 * Odd-Erik Frantzen
 * Aleksander Johansen
 * Brage Wichstrøm
-## How will the findings of test be conveyed?
+## How will the findings of the test be conveyed?
 Will be conveyed in written form as a part of the final report. 
 ## When will we meet to decide further actions as a result of the findings of this test? 
 Monday, 21.01.2019
