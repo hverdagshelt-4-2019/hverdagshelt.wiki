@@ -13,6 +13,8 @@ git clone https://github.com/hverdagshelt-4-2019/hverdagshelt/
 
 cd hverdagshelt/client
 
+sudo npm install -g node-gyp 
+
 npm install
 
 npm run build-prod
