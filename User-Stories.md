@@ -17,8 +17,10 @@
 * [Change status and respond to tickets they've been added to](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-11)
 * [See a list of tickets assigned to them](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-17)
 * [Add a new company to the ticket assigned to them](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-18)
+* [Can see national statistics](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-34)
+* [Can see statistics for each kommune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-35)
 ## Commune workers can
-* ##### Commune workers can do everything a normal user can.
+* ##### Commune workers can do everything a normal user can do.
 * [Change status of tickets in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-12)
 * [Create a user on the system](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-13)
 * [See a list of all open and closed tickets](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-14)
