@@ -1,4 +1,4 @@
-Any user
+Company users
 ## wants to
 Assign the ticket to another commune they have a deal with
 ## so they can
