@@ -7,4 +7,4 @@ I can remove unwanted users
 Low
 ## Criterias
 * Must get a confirmation popup, to ensure that accidental deletion doesn't occur
-* Admin can delete a user from a list
+* Admin can delete a company from a list
