@@ -26,5 +26,15 @@
 * [Add a company to a ticket](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-23)
 * [Edit and delete events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-24)
 * [Delete tickets](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-19)
+* [Edit and delete events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-25)
+* [Give an account a company](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-31)
 ## Admins can
-* [Create categories](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-25)
+# Admins can to everything commune workers can do.
+* [Create categories](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-26)
+* [Delete categories](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-27)
+* [Delete users](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-28)
+* [Delete companies](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-29)
+* [Delete commune workers](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-30)
+* [Create admins](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-32)
+* [Create commune workers](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-33)
+
