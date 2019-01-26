@@ -1,1 +1,1 @@
-![EER diagram of database](/images/EER.png)
+![EER diagram of database](./images/EER.png)
