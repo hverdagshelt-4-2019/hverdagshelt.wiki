@@ -9,28 +9,28 @@ Run the following:
 
 
 
-git clone https://github.com/hverdagshelt-4-2019/hverdagshelt/
+git clone https://github.com/hverdagshelt-4-2019/hverdagshelt/;
 
-cd hverdagshelt/client
+cd hverdagshelt/client;
 
-sudo npm install -g node-gyp 
+npm install;
 
-npm install
-
-npm run build-prod
+npm run build-prod;
 
 
 
-cd ..
+cd ..;
 
 
 
-cd server
+cd server;
 
-npm install
+sudo npm install -g node-gyp; 
 
-cd sslcert
+npm install;
 
-./ssl_setup.sh
+cd sslcert;
 
-sudo npm run start-prod
+./ssl_setup.sh;
+
+sudo npm run start-prod;
