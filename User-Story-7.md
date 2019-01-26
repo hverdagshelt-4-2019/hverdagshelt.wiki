@@ -7,4 +7,4 @@ Be updated on the state of their active tickets, and see their old tickets
 High
 ## Criterias
 * User can go to the page "my tickets"
-* System will get all tickets, both active and finished, from the user and present them
+* System will get all tickets, both active and finished, for the user and present them
