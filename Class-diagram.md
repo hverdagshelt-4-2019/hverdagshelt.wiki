@@ -1,3 +1,6 @@
+Generated using WebStorm class diagram creator. 
+![](https://i.imgur.com/9YZ3JpV.png)
+
 Visual paradigm decided to eat it and stop working :/
 ![](https://i.imgur.com/cFWCxFH.png)
 
