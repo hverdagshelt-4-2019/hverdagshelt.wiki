@@ -1,9 +1,10 @@
-Public worker
-## Wants to
-Set user as a company
-## So I can
-Have users that are companies
+Commune workers
+## Want to
+Add a new companies
+## So they can
+Add new companies if the companies they want to assign tickets to are not registered
 ### Priority
-Low
+High
 ## Criteria
-* Have a list of users to set a company to
+* A form to write the account in
+* Auto-fill to give suggestion based on registered accounts
