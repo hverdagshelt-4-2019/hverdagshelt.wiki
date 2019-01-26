@@ -7,4 +7,4 @@ Delete tickets with bad info or content that should not be one the site
 Low
 ## Criteria
 * Have a delete button on each ticket
-* Get a warning box before deleteing
+* Get a warning box before deleting
