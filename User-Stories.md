@@ -15,6 +15,8 @@
 * [See information about one event](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-23)
 * [Can see national statistics](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-34)
 * [Can see statistics for each commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-35)
+* [View a help page](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-36)
+* [View a page with information about the site and contact info](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-37)
 ## Companies can
 * [Change status and respond to tickets they've been added to](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-11)
 * [See a list of tickets assigned to them](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-17)
