@@ -30,3 +30,8 @@
 * **get '/users':** Takes an authorization token to make sure the logged in user has an administrative level of admin. If that's the case, a list of all users who are not registered as admin, company or public worker will be returned. (id, email, username)
 * **get '/admins':** Takes an authorization token to make sure the logged in user has an administrative level of admin. If that's the case, a list of all users registered as admin will be returned. (id, email, username)
 * **get '/publicworkers':** Takes an authorization token to make sure the logged in user has an administrative level of admin. If that's the case, a list of all users registered as public workers will be returned. (id, email, username, commune of employment)
+* **get '/followedCommunes':** Takes an authorization token from logged in user and returns all communes "followed" by said user.
+* **get '/unfollowedCommunes':** Takes an authorization token from logged in user and returns all commune not "followed" by said user.
+* **get '/communeByCoordinates/:lat/:lng':** Takes in a set of coordinates (lat, lng) and makes a request to google. Google then returns a dataset from which we extract the commune name and county in which the coordinates are located.
+* **get '/comments/:ticket_id':** 
+* **get '/tokenValid':** 
