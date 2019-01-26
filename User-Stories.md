@@ -24,7 +24,6 @@
 ## Commune workers can
 * ##### Commune workers can do everything a normal user can do.
 * [Change status of tickets in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-12)
-* [Create a user on the system](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-13)
 * [See a list of all open and closed tickets](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-14)
 * [Register events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-15)
 * [Edit and delete events in their commune](https://github.com/hverdagshelt-4-2019/hverdagshelt/wiki/User-Story-16)
