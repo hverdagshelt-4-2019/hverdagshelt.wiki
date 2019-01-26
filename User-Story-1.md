@@ -5,7 +5,7 @@ Create a user on the system
 Use the system
 ### Priority
 High
-## Criterias
+## Criteria
 * Valid email and password entered
-* If email alredy registered error shows
-* stored passowrd will be encrypted with hashing and salt"
+* If email already registered error shows
+* stored password will be encrypted with hashing and salt"
