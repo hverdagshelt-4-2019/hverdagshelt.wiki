@@ -1,6 +1,6 @@
 Compile bundle.js:
 ```
-cd hverdagshelt/client;
+cd client;
 npm install;
 npm run build-prod;
 ```
