@@ -1,36 +1,31 @@
+Compile bundle.js:
+`cd hverdagshelt/client;`
+`npm install;`
+`npm run build-prod;`
 
-Full compilation:
+Set up server:
 
 copy example_private.config.js and name the copy private.config.js
 
 Fill in all the fields (between the quotes) in private.config.js, keeping the quotes
 
-Run the following: 
+If https is desired, edit /server/src/index.js and change
+`let isProd = false;`
+to say
+`let isProd = true;`
 
+Set ports in private.config.js, and set up forwarding so calls to port 80 go to the first port, and calls to port 443 go to port 8080
 
+Get a valid CA certificate
 
-git clone https://github.com/hverdagshelt-4-2019/hverdagshelt/;
+Run the following to set up the server's dependencies: 
 
-cd hverdagshelt/client;
+`cd server;`
+`sudo npm install -g node-gyp; `
+`npm install;`
+`cd sslcert;`
+`./ssl_setup.sh;`
 
-npm install;
-
-npm run build-prod;
-
-
-
-cd .. ;
-
-
-
-cd server;
-
-sudo npm install -g node-gyp; 
-
-npm install;
-
-cd sslcert;
-
-./ssl_setup.sh;
-
-sudo npm run start-prod;
+To start the server, run the following:
+`cd server;`
+`npm run start-prod`
