@@ -8,4 +8,4 @@ High
 ## Criteria
 * Valid email and password entered
 * If email already registered error shows
-* stored password will be encrypted with hashing and salt"
+* stored password will be encrypted with hashing and salt
