@@ -22,10 +22,10 @@ Get a valid CA certificate
 
 Run the following to set up the server's dependencies: 
 
-`cd server;`
+```cd server
 
 `sudo npm install -g node-gyp; `
-
+```
 `npm install;`
 
 `cd sslcert;`
