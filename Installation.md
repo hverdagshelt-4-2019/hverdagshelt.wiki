@@ -19,7 +19,7 @@ npm run build-prod;
 
 
 
-cd ..;
+cd .. ;
 
 
 
