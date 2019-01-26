@@ -1,1 +1,1 @@
-![Architecture diagram](https://i.imgur.com/LICC0d0.png)
+![Architecture diagram](./images/Architecture.png)
