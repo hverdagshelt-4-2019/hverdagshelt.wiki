@@ -5,7 +5,7 @@ Change password
 Change it to something they want / something they'll remember / stay secure
 ### Priority
 Low
-## Criterias
+## Criteria
 * Old password is required to ensure the actual user is responsible
 * If the old password is correct, the user can enter a new password
 * User must write the new password twice, to assure that it is written correctly
