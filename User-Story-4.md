@@ -5,7 +5,7 @@ recover their account after losing their password
 log in and use the system again.
 ### Priority
 Medium
-## Criterias
+## Criteria
 * Can click a link on the login page to get mail sent
 * Mail is sent and contains new password
 * User can log in with the new password
