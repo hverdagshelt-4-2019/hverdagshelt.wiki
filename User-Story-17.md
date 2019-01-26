@@ -1,4 +1,4 @@
-Any user
+Company user
 ## wants to
 See all the tickets assign to them
 ## so they can
