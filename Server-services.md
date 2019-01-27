@@ -37,4 +37,11 @@
 * **get '/tokenValid':** 
 * **get '/ticketAmountNationally':** Gets the number of all tickets ever published. 
 * **get '/solvedTicketsNationally':** Gets the number of all tickets solved.
-* **get '/getTicketAmountByCategoryNationally':** Gets the number of all tickets ever published in a specific category.  
+* **get '/getTicketAmountByCategoryNationally':** Gets the number of all tickets ever published in each different category.  
+* **get '/getTicketAmountByMonthNationally':** Gets the number of all tickets ever published in each different month.
+* **get '/ticketAmountLocally/:commune':** Gets the number of all tickets ever published in a certiain commune. A commune is needed in the request. 
+* **get '/solvedTicketsLocally/:commune':** Gets the number of all tickets solved in a certain commune. A commune is needed in the request. 
+* **get '/getTicketAmountByCategoryLocally/:commune':** Gets the number of all tickets ever published in each different category, in a certain commune. A commune is needed in the request. 
+* **get '/getTicketAmountByMonthLocally/:commune':** Gets the number of all tickets ever published in each different month, in a certain commune. A commune is needed in the request. 
+
+
