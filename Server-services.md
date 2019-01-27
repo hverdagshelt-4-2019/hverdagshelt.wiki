@@ -22,7 +22,7 @@
 * **get '/user':** Takes authorization token from a logged in user to return it's user information (id, email, username)
 * **get '/ticket/:id':** Takes in a ticket id to return information about the ticket (Title, description, submitter-information, image-url, coordinates, responsible commune name, company name (if a company has been specified), status, submission time, completion time if problem is solved, category)
 * **get '/tickets':** Takes an authorization token, if available, and returns a list containing all tickets registered in a users desired communes. If a user is not logged in, all tickets will be returned.
-* **get '/ticketsMap/:commune':** @brage will do this.
+* **get '/ticketsMap/:commune':** Takes an authorization token and a commune as a parmeter. If there is no token it will return a list of all tickets in the commune sent as a parmameter. If the token is valid it will return a list of all tickets in the commune tied to that user.
 * **get '/ticketsByUser':** Takes authorization token from a logged in user to return all tickets registered by said user.
 * **get '/event/:id':** Takes in a event-id to return information about the event (Title, description, image-url, date and time, commune where the event is taking place, category)
 * **get '/events':** Takes a authorization token, if available, and returns all events from the logged in users desired communes. If no user is logged in, all events from all communes will be returned.
