@@ -59,19 +59,19 @@
 * **post '/followCommune/:commune':** Takes in a authorization token and a json object conatining a commune name. If a user is logged in, the token provides us with it's id, and together with the commune name it's added that users list of followed communes in the database.
 
 ## Put requests:
-* **put /forgotPassword/:email':** Takes in an email and changes the password for the user. The new password is randomly generated and sent to the user's email.
-* **put /ticketedit/:id':** Takes in and id and uses it to edit a specific ticket. The new ticket data is sent via req.body. A token is also sent to make sure that the original poster of the ticket is the one doing the call
-* **put /usermail/:email':** Takes in an email and uses it to edit the user's mail. A token must also be sent, so that the server knows which user to edit. If this is done succssfully, an email will be sent to the new email.
-* **put /username:** Takes in a token and req.body to change a user's username.
-* **put /userpass:** Takes in a token and req.body to change a user's password. The server will also check that the password consists of at least 8 characters
-* **put /event/:id':** Takes in an id and uses it to edit a specific event. A token must be sent to ensure the user is either and admin or a public worker. A req.body must also be sent for the server to update the event with new data.
-* **put /ticketstatus/:ticket_id:** Takes in a ticket id and uses it to edit the status of a specific ticket. The user requesting this must be a public worker and therefore a token is sent in to ensure this. The new status is sent via req.body.
-* **put /ticketcomp/:ticket_id:** Takes in a ticket id and uses it to set a responsible company for a specific ticket. The user requesting this must be either an admin or a public worker, so a token must be sent to confirm this.
+* **put '/forgotPassword/:email':** Takes in an email and changes the password for the user. The new password is randomly generated and sent to the user's email.
+* **put '/ticketedit/:id':** Takes in and id and uses it to edit a specific ticket. The new ticket data is sent via req.body. A token is also sent to make sure that the original poster of the ticket is the one doing the call
+* **put '/usermail/:email':** Takes in an email and uses it to edit the user's mail. A token must also be sent, so that the server knows which user to edit. If this is done succssfully, an email will be sent to the new email.
+* **put '/username:** Takes in a token and req.body to change a user's username.
+* **put '/userpass:** Takes in a token and req.body to change a user's password. The server will also check that the password consists of at least 8 characters
+* **put '/event/:id':** Takes in an id and uses it to edit a specific event. A token must be sent to ensure the user is either and admin or a public worker. A req.body must also be sent for the server to update the event with new data.
+* **put '/ticketstatus/:ticket_id:** Takes in a ticket id and uses it to edit the status of a specific ticket. The user requesting this must be a public worker and therefore a token is sent in to ensure this. The new status is sent via req.body.
+* **put '/ticketcomp/:ticket_id:** Takes in a ticket id and uses it to set a responsible company for a specific ticket. The user requesting this must be either an admin or a public worker, so a token must be sent to confirm this.
 
 ## Delete requests:
-* **delete /unfollowCommune/:commune:** Takes in a commune and removes it from the users followed communes. The token is used to determine which user wants to unsubscribe from the commune.
-* **delete /ticket/:id':** Takes an id and uses it to delete a ticket. A token has to be sent as well to ensure that the user doing the call is either an admin or a public worker.
-* **delete /user/:email':** Takes in an email and deletes the user with said email in the database. A token is also sent to ensure that the user doing the call is an admin.
-* **delete /event/:id':** Takes in an id and uses it to delete an event. A token is also sent in to make sure it's an admin or a public worker that is trying to delete the event.
-* **delete /ticketCategory/:name:** Takes in a name and uses it to delete a ticket category. A token must also be sent to ensure the user is an admin.
-* **delete /happeningCategory/:name:** Takes in a name and uses it to delete an event category. A token must also be sent to ensure that the user is an admin.
+* **delete '/unfollowCommune/:commune:** Takes in a commune and removes it from the users followed communes. The token is used to determine which user wants to unsubscribe from the commune.
+* **delete '/ticket/:id':** Takes an id and uses it to delete a ticket. A token has to be sent as well to ensure that the user doing the call is either an admin or a public worker.
+* **delete '/user/:email':** Takes in an email and deletes the user with said email in the database. A token is also sent to ensure that the user doing the call is an admin.
+* **delete '/event/:id':** Takes in an id and uses it to delete an event. A token is also sent in to make sure it's an admin or a public worker that is trying to delete the event.
+* **delete '/ticketCategory/:name:** Takes in a name and uses it to delete a ticket category. A token must also be sent to ensure the user is an admin.
+* **delete '/happeningCategory/:name:** Takes in a name and uses it to delete an event category. A token must also be sent to ensure that the user is an admin.
