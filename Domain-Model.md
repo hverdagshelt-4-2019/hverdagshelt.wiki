@@ -1,0 +1,1 @@
+![Domain model](./images/Domain_Model.png)
