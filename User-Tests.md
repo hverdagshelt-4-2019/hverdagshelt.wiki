@@ -171,4 +171,7 @@ The feedback shows that it’s a good site with a comfortable design (bearing in
 * Redirects at logical places, and more instructions on some of the pages. As well as filtration for tickets. (User 1)
 * Filtration and more information about what I should do as a user. (User 2)
 * Would like some more feedback to the user and more structure on all the tickets.(User 3)
+## Early conceptual models
+### Main page after a user logs in
+![User logged in](![userloggedin](https://user-images.githubusercontent.com/45125085/51800051-40a47000-222a-11e9-814e-69824afd97ec.PNG))
 
