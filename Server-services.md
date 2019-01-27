@@ -64,7 +64,7 @@
 * **put /usermail/:email':** Takes in an email and uses it to edit the user's mail. A token must also be sent, so that the server knows which user to edit. If this is done succssfully, an email will be sent to the new email.
 * **put /username:** Takes in a token and req.body to change a user's username.
 * **put /userpass:** Takes in a token and req.body to change a user's password. The server will also check that the password consists of at least 8 characters
-* **put /event/:id:** Takes in an id and uses it to edit a specific event. A token must be sent to ensure the user is either and admin or a public worker. A req.body must also be sent for the server to update the event with new data.
+* **put /event/:id':** Takes in an id and uses it to edit a specific event. A token must be sent to ensure the user is either and admin or a public worker. A req.body must also be sent for the server to update the event with new data.
 * **put /ticketstatus/:ticket_id:** Takes in a ticket id and uses it to edit the status of a specific ticket. The user requesting this must be a public worker and therefore a token is sent in to ensure this. The new status is sent via req.body.
 * **put /ticketcomp/:ticket_id:** Takes in a ticket id and uses it to set a responsible company for a specific ticket. The user requesting this must be either an admin or a public worker, so a token must be sent to confirm this.
 
