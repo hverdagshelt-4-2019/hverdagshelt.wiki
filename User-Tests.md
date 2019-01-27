@@ -94,7 +94,7 @@ The test subjects expressed that the page looked alright, and that it was fairly
 ## Change which communes you follow
 (User 1) No problems.
 (User 2) No problems with following communes, but wanted a filtration for different communes on the ticket list. Wanted this because it would be frustrating to unfollow all but one commune to filter the tickets that are shown. 
-(User 3) No problem with this, but like I mentioned earlier I would like more structure on the ticket list. Especially when you add more communes.
+(User 3) No problem with this, but would like more structure on the ticket list. Especially when you add more communes.
 
 ## Update a ticket as a commune worker
 (User 1, user 2, user 3) Wanted a filter for open and closed tickets. 
