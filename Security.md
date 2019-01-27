@@ -8,7 +8,7 @@ Login state is maintained through tokens, which are signed using among other thi
 
 API requests with any sensitivity ensure you're using a valid token before continuing, so even a fake or modded client cannot access sensitive information without privilege.
 
-We have focused on OWASP 2013 punkt 1 og 3, e.g. SQL Injection and XSS respectively. To guard against SQL Injection, we use prepared statements for every dao call, which escapes all parameters so user data cannot be executed.
+We have focused on OWASP 2013 punkt 1 and 3, being SQL Injection and XSS respectively. To guard against SQL Injection, we use prepared statements for every dao call, which escapes all parameters so user data cannot be executed.
 We have used React for the frontend, which is secured against Cross Site Scripting (XSS) in most cases. It should be noted that there are ways to perform XSS attacks against React code, but this is only if there has been used "dangerouslySet InnerHTML" properties or if there are props an attacker is allowed to define. We've therefore avoided these.
 
 To test security, we've mainly done manual testing against pages where it's common to find mistakes. We've also used a tool called "owasp-zap" that scans a website for known risks. This tool found nothing of consequence.
