@@ -1,0 +1,1 @@
+[![Build Status](https://travis-ci.org/hverdagshelt-4-2019/hverdagshelt.svg?branch=master)](https://travis-ci.org/hverdagshelt-4-2019/hverdagshelt)[![Coverage Status](https://coveralls.io/repos/github/hverdagshelt-4-2019/hverdagshelt/badge.svg?branch=master)](https://coveralls.io/github/hverdagshelt-4-2019/hverdagshelt?branch=master)
