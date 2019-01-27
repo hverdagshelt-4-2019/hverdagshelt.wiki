@@ -35,3 +35,6 @@
 * **get '/communeByCoordinates/:lat/:lng':** Takes in a set of coordinates (lat, lng) and makes a request to google. Google then returns a dataset from which we extract the commune name and county in which the coordinates are located.
 * **get '/comments/:ticket_id':** 
 * **get '/tokenValid':** 
+* **get '/ticketAmountNationally':** Gets the number of all tickets ever published. 
+* **get '/solvedTicketsNationally':** Gets the number of all tickets solved.
+* **get '/getTicketAmountByCategoryNationally':** Gets the number of all tickets ever published in a specific category.  
