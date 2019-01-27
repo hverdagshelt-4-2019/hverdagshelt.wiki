@@ -5,6 +5,8 @@
 
 **Commune:** The commune in which a tickets problem/fault/shortcoming is located.
 
+**Followed Communes:** A followed commune is a commune of interest to a user. When logged in, a user will be able to see all tickets/event registered in it's followed communes. A user can follow as many communes as he/she likes unless the user is registered as company/admin/publicworker.
+
 **Authorization token:** An encrypted "token" stored in localStorage on a users computer  after login. Contains information about the user that is used by the server when handling requests.
 
 **User:** A registered user who is not an admin, public worker or a company employee.
@@ -33,8 +35,8 @@
 * **get '/followedCommunes':** Takes an authorization token from logged in user and returns all communes "followed" by said user.
 * **get '/unfollowedCommunes':** Takes an authorization token from logged in user and returns all commune not "followed" by said user.
 * **get '/communeByCoordinates/:lat/:lng':** Takes in a set of coordinates (lat, lng) and makes a request to google. Google then returns a dataset from which we extract the commune name and county in which the coordinates are located.
-* **get '/comments/:ticket_id':** 
-* **get '/tokenValid':** 
+* **get '/comments/:ticket_id':** Takes in the id of a chosen ticket to return all it's registered comments. (comment text, submitters username, comment id)
+* **get '/tokenValid':** Takes in a authorization token and verifie it. If the token is valid, the request returns a sttus 200. In case of an invalid token, a status 418 is returned.
 * **get '/ticketAmountNationally':** Gets the number of all tickets ever published. 
 * **get '/solvedTicketsNationally':** Gets the number of all tickets solved.
 * **get '/getTicketAmountByCategoryNationally':** Gets the number of all tickets ever published in each different category.  
@@ -43,5 +45,15 @@
 * **get '/solvedTicketsLocally/:commune':** Gets the number of all tickets solved in a certain commune. A commune is needed in the request. 
 * **get '/getTicketAmountByCategoryLocally/:commune':** Gets the number of all tickets ever published in each different category, in a certain commune. A commune is needed in the request. 
 * **get '/getTicketAmountByMonthLocally/:commune':** Gets the number of all tickets ever published in each different month, in a certain commune. A commune is needed in the request. 
-
-
+## Post requests:
+* **post '/user':** Takes in a json object with information (email, username, password) about a new user and tries to create a new user with this information in the database. If successful, a confirmation email will be sent to the new user. If the user already exists, the request will return a status 422.
+* **post '/login':** Takes in a josn object with login credentials from the login screen. The password is hashed, and with the username is used to find a matching pair in the database. If a match is found, a token containing the users id, email, administrative level and potential commune/company name will be created and returned.
+* **post '/ticket':** Takes in a authorization token and a json object with information about the new ticket. The token is used to get the submitters id, and is sent to the database with the ticket information. (Submitter id, title, description, image url, coordinates, commune, category) 
+* **post '/event':** Takes in an authorization token and a json object containing information about an upcoming event. The token is used to make sure the submitter of the event is a publicworker or admin as these are the only users who is authorized to register new events. If the correct user is logged in, a new event will be registered with the submitters id and the information in the json object. (Title, description, time, commune, submitter id, category, image url) 
+* **post '/comment/:id':** Takes in an authorization token and a json object containing informatio about a comment. (Ticket id, description). Together wih this information, the username and id of the submitter is sent into the database and makes a new comment on the chosen ticket.
+* **post '/eventcat':** Takes in an authorization token and a json object containing information about a new event category. The token is used to make sure an admin is logged in and  tries to create a new category. If successful, a new category to register events under is created in the database.
+* **post '/ticketcat':** Takes in an authorization token and a json object containing information about a new ticket category. The token is used to make sure an admin is logged in and tries to create a new category. If successful, a new category to register tickets under is created in the database. 
+* **post '/admin':** Takes in an authorization token and a json object containgin user information about a existing user. The token is used to make sure an admin is making the request. If successful the user in the object will be added to the list of administrators in the database.
+* **post '/company':** Takes in a authorization token and a json object containing information about a new company. If the user logged in is a public worker of admin, the user in the object will be aded to the list of companies together with the company name.
+* **post '/publicworker':** Takes in an authorization token and a json objet containing information about a existing user. If the logged in user is admin, the user in the object will be added to the list of public workers in the database together with the users commune of employment.
+* **post '/followCommune/:commune':** Takes in a authorization token and a json object conatining a commune name. If a user is logged in, the token provides us with it's id, and together with the commune name it's added that users list of followed communes in the database.
