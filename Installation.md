@@ -20,12 +20,12 @@ Set ports in private.config.js, and set up forwarding so calls to port 80 go to 
 
 Get a valid CA certificate
 
-Run the following to set up the server's dependencies: 
-
 NOTE: Argon2, the module used for hashing, needs python installed to run. To install run this command:
 ```
 npm --add-python-to-path i -g windows-build-tools
 ```
+
+Run the following to set up the server's dependencies: 
 
 ```
 cd server
