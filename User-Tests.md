@@ -173,4 +173,15 @@ The feedback shows that it’s a good site with a comfortable design (bearing in
 * Would like some more feedback to the user and more structure on all the tickets.(User 3)
 ## Early conceptual models
 ### Main page after a user logs in
+![User mainpage mockup](./images/UserLoggedIn.PNG)
+### Ticketpage for user (Top half)
+![Ticketpage 1 for user mockup](./images/AddedTicket1.PNG)
+### Ticketpage for user (Bottom half)
+![Ticketpage 2 for user](./images/AddedTicket2.PNG)
+### Main page for a commune worker
+![Commune worker main page mockup](./images/CommuneWorkerMain.PNG)
+### Ticketpage for commune worker (Top half)
+![Commune worker ticketpage 1 mockup](./images/CommuneWorkerTicket1.PNG)
+### Ticketpage for commune worker (Bottom half)
+![Commune worker ticketpage 2 mockup](./images/CommuneWorkerTicket2.PNG)
 
