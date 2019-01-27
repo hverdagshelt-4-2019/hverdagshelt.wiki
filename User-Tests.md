@@ -19,7 +19,7 @@ A laptop and a Samsung Galaxy S8.
 5. Edit their ticket
 6. Change which communes you follow
 7. As a commune worker, set the status of a ticket
-## What schedule are you following?
+## What is the schedule for the test?
 We’ll test one user at a time, to ensure that one user will not influence another. We plan to use approximately 10 min on each user. 
 ## Which questions are you going to ask the user before and after the test?
 ### Before the test:
